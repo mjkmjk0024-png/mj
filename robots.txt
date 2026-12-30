@@ -1,0 +1,10 @@
+User-agent: Yeti
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bestkoreasetup.com/sitemap.xml
